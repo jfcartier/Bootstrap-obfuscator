@@ -1,0 +1,19 @@
+{
+  "name": "bootstrap-obfus",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "postbuild": "node tools/make-map.mjs && node tools/apply-map.mjs",
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "bootstrap": "^5.3.8",
+    "cssnano": "^6.1.2",
+    "postcss": "^8.4.47",
+    "sass": "^1.92.1",
+    "vite": "^5.4.2"
+  }
+}
