@@ -6,7 +6,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "postbuild": "node tools/make-map.mjs && node tools/apply-map.mjs",
+    "postbuild": "node tools/make-map.mjs && node tools/apply-map.mjs"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.20",
